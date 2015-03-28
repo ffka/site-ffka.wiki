@@ -1,1 +1,1 @@
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://raw.githubusercontent.com/ffka/propaganda/master/logos/export/freifunk_karlsruhe_logo_transparent_1000.png" height="300px"/>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img src="https://raw.githubusercontent.com/ffka/propaganda/master/logos/export/freifunk_karlsruhe_logo_transparent_1000.png" height="300px"/>
