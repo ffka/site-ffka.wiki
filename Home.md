@@ -1,2 +1,1 @@
-In diesem Wiki werden die wichtigsten Informationen gesammelt.  
-Hierzu zählen Ansprechpartner, wichtige Informationen zur Infrastruktur usw.
+[[https://raw.githubusercontent.com/ffka/propaganda/master/logos/export/freifunk_karlsruhe_logo_transparent_1000.png | height = 300px]]
