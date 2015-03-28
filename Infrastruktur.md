@@ -27,3 +27,24 @@ Wir nutzen dadurch das [AS201701](http://bgp.he.net/AS201701) um vom Freifunk in
 
 Die Liste der von uns verwendeten Anbindungen wird hier noch mit Ansprechpartnern aktualisiert.  
 Hierzu müssen die Informationen jedoch Seitens des Freifunk Rheinlands [zur Verfügung gestellt werden](https://wiki.freifunk-rheinland.net/Netzwerk/Backbone_Adressierung).
+
+# Kommunikation
+Wir müssen reden.
+
+## Mailserver
+|Domain|Server|Ansprechpartner|
+|------|------|---------------|
+|freifunk-karlsruhe.de|mx.planb.de|strehi|
+|ffka.net||||
+
+Die E-Mail Server sollen in Zukunft von Ik4ru5 betreut werden. Die Änderung der DNS wird an strehi weitergeleitet. Dann soll es auch einen MX für ffka.net selbst geben.
+
+## Mailingliste
+|Adresse|Info|Ansprechpartner|
+|-------|----|---------------|
+|freifunk-ka@entropia.de|[freifunk-ka](https://lists.bl0rg.net/cgi-bin/mailman/listinfo/freifunk-ka)||
+
+Die Mailingliste wird für wichtige Ankündigungen und auch als eine erste Anlaufstelle für interessierte Freifunker genutzt.
+
+## Social Media
+Zu [Twitter und Facebook gibt es eine eigene Seite](https://github.com/ffka/site-ffka/wiki/Social-Media)
