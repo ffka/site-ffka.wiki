@@ -20,3 +20,10 @@ Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk von Freifun
 | IP Adressen | `10.214.0.4`, `144.76.47.106`, `2a01:4f8:191:140a::10` |
 | Aufgaben | Supernode |
 | Ansprechpartner | another, ..., ... |
+
+## Backbones 
+Backbones, die Systeme welche zwischen unseren Albufern und dem Internet stehen werden vom [Freifunk Rheinland e.V.](http://freifunk-rheinland.net) betrieben. Karlsruhe ist eine Domäne innerhalb des Freifunk Rheinland.  
+Wir nutzen dadurch das [AS201701](http://bgp.he.net/AS201701) um vom Freifunk in das Internet zu gelangen.
+
+Die Liste der von uns verwendeten Anbindungen wird hier noch mit Ansprechpartnern aktualisiert.  
+Hierzu müssen die Informationen jedoch Seitens des Freifunk Rheinlands [zur Verfügung gestellt werden](https://wiki.freifunk-rheinland.net/Netzwerk/Backbone_Adressierung).
