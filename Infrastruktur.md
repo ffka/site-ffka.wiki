@@ -45,3 +45,7 @@ Die E-Mail Server sollen in Zukunft von Ik4ru5 betreut werden. Die Änderung der
 |freifunk-ka@entropia.de|[freifunk-ka](https://lists.bl0rg.net/cgi-bin/mailman/listinfo/freifunk-ka)||
 
 Die Mailingliste wird für wichtige Ankündigungen und auch als eine erste Anlaufstelle für interessierte Freifunker genutzt.
+
+## IRC
+* Channel #ffka im Hackint IRC
+* [Direktlink](irc://irc.hackint.org/ffka)
