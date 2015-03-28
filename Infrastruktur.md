@@ -5,7 +5,7 @@ Auf der offiziellen [Webseite](http://freifunk-karlsruhe.de) werden fertige Imag
 Für Geräte von Buffalo sind eigene Images zum installieren per TFTP notwendig. Diese kann man [hier beziehen](https://dev.system.im/Freifunk/images.freifunk-karlsruhe.de/).
 
 ## Supernodes
-Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk von Freifunk Karlsruhe.
+Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk.
 
 |albufer0||
 |--------|------------------:|
