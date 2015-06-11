@@ -21,6 +21,14 @@ Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk.
 | Aufgaben | Supernode |
 | Ansprechpartner | another, ..., ... |
 
+
+|albufer2||
+|--------|------------------:|
+| Domain | ------ |
+| IP Adressen | ``, `78.47.79.227 `, `2a01:4f8:d16:85c3::2` |
+| Aufgaben | Supernode |
+| Ansprechpartner | another, ..., ... |
+
 ## Backbones 
 Backbones, die Systeme welche zwischen unseren Albufern und dem Internet stehen werden vom [Freifunk Rheinland e.V.](http://freifunk-rheinland.net) betrieben. Karlsruhe ist eine Domäne innerhalb des Freifunk Rheinland.  
 Wir nutzen dadurch das [AS201701](http://bgp.he.net/AS201701) um vom Freifunk in das Internet zu gelangen.
