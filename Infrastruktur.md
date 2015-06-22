@@ -12,7 +12,7 @@ Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk.
 | Domain | albufer0.ffka.net |
 | IP Adressen | `10.214.0.3`, `78.46.150.244`, `2a01:4f8:d13:54c8::2` |
 | Aufgaben | Supernode, freifunk-karlsruhe.de |
-| Ansprechpartner | strehi, ..., ... |
+| Ansprechpartner | strehi, psy, ... |
 
 |albufer1||
 |--------|------------------:|
