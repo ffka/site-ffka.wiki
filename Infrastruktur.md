@@ -25,7 +25,7 @@ Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk.
 |albufer2||
 |--------|------------------:|
 | Domain | ------ |
-| IP Adressen | ``, `78.47.79.227 `, `2a01:4f8:d16:85c3::2` |
+| IP Adressen | `<tba>`, `78.47.79.227 `, `2a01:4f8:d16:85c3::2` |
 | Aufgaben | Supernode |
 | Ansprechpartner | herrbett, ..., ... |
 
