@@ -77,7 +77,7 @@ Die E-Mail Server sollen in Zukunft von Ik4ru5 betreut werden. Die Änderung der
 ## Mailingliste
 |Adresse|Info|Ansprechpartner|
 |-------|----|---------------|
-|freifunk-ka@entropia.de|[freifunk-ka](https://lists.bl0rg.net/cgi-bin/mailman/listinfo/freifunk-ka)||
+|freifunk-ka@entropia.de|[freifunk-ka](https://lists.bl0rg.net/cgi-bin/mailman/listinfo/freifunk-ka)|another|
 
 Die Mailingliste wird für wichtige Ankündigungen und auch als eine erste Anlaufstelle für interessierte Freifunker genutzt.
 
