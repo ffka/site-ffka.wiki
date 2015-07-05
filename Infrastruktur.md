@@ -19,7 +19,7 @@ Stand `2015-03-28` nutzen wir zwei sogenannte Supernodes im Netzwerk.
 | Domain | albufer1.ffka.net |
 | IP Adressen | `10.214.0.4`, `144.76.47.106`, `2a01:4f8:191:140a::10` |
 | Aufgaben | Supernode |
-| Ansprechpartner | another, ..., ...|
+| Ansprechpartner | ..., ..., ...|
 
 
 |albufer2||
