@@ -49,18 +49,18 @@ Verteilen der Firmware:
 
 Voraussetzungen:
 * Die Tags in diesem Repository müssen nach folgendem Schema erstellt werden und dürfen keine Leer- oder Sonderzeichen enthalten:  
-  `[Benutzerkürzel-]<Version>-<GLUON_BRANCH>-[Featuretext-]`  
+  `[Benutzerkürzel-]<Version>-<GLUON_BRANCH>-[Featuretext-].[Fortlaufender Zähler]`  
   `<Version>` darf nun kein v-Präfix mehr haben.  
 
   Beispiele:  
-  `TAGNAME1=chris-0.2.90-beta-kmod-usbnet`  
-  `TAGNAME2=0.2.90-stable`  
-  `TAGNAME3=0.2.93-experimental`  
+  `TAGNAME1=chris-0.2.90-beta-kmod-usbnet.0`  
+  `TAGNAME2=0.2.90-stable.1`  
+  `TAGNAME3=0.2.93-experimental.7`  
 
   Aus dem Tag bestimmt der Buildbot die Variable `GLUON_RELEASE`, die in der Url für das opkg-Repository
   aber auch für den Autoupdater bei der Versionsprüfung verwendet wird, nach folgendem Schema:  
-  `GLUON_RELEASE=<TAGNAME>-<GLUON_VERSION>-<YYYYMMDD>`  
-  die `GLUON_VERSION` ist aktuell 2016.2.1. Die URL zum Webserver sieht dann wie folgt aus:  
+  `GLUON_RELEASE=<TAGNAME>-<YYYYMMDD>`  
+  Der fortlaufende Zähler zeigt den Entwicklungsfortschritt, der durch den Buildbot hinzugefügte Datumsstempel das Alter der Firmware an. Die URL zum Webserver sieht dann wie folgt aus:  
   `http://firmware.karlsruhe.freifunk.net/images/<GLUON_RELEASE>/{images,modules}/...`
 
 * Die Jenkins-Jobs dürfen keine Abhängigkeiten zu weiteren Scripten, Dateien, etc. in site-ffka oder gluon haben.
