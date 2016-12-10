@@ -65,3 +65,18 @@ Voraussetzungen:
 
 * Die Jenkins-Jobs dürfen keine Abhängigkeiten zu weiteren Scripten, Dateien, etc. in site-ffka oder gluon haben.
   Stattdessen sollen benötigte Funktionen in die Jobs integriert werden.
+
+***
+
+Transitionstabelle der Branches zu Tags:
+* experimental   -> 0.2.43-exp.1
+* beta           -> 0.2.50-beta.1
+* gluon-master   -> 0.2.3-exp.1
+* gluon-2016.1   -> 0.2.70-exp.1
+* gluon-2016.1.4 -> 0.2.75-stable.1
+* gluon-2016.1.6 -> 0.2.81-beta.1
+* gluon-2016.2   -> 0.2.91-beta.1
+* gluon-2016.2.1 -> 0.2.99-beta.1
+
+Branch-Umbenennungen:
+* l2tp-turbo-experimental -> herrbett-0.2.71-l2tp
