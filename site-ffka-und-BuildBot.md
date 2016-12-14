@@ -64,7 +64,7 @@ Voraussetzungen:
   Der fortlaufende Zähler zeigt den Entwicklungsfortschritt, der durch den Buildbot hinzugefügte Datumsstempel das Alter der Firmware an. Die URL zum Webserver sieht dann wie folgt aus:  
   `http://firmware.karlsruhe.freifunk.net/images/<GLUON_RELEASE>/{images,modules}/...`
 
-  Ebenso wird GLUON_BRANCH automatisch anhand des Tagnamen ermittelt. Daher dürfen die Schlüsselwörter `experimental`. `beta`, `stable` nur einzeln vorkommen. Desweiteren ist das alte Schlüsselwort `exp` für `experimental` nicht mehr gültig.
+  Ebenso wird GLUON_BRANCH automatisch anhand des Tagnamen ermittelt. Daher dürfen die Schlüsselwörter `experimental`, `beta` bzw. `stable` nur einzeln vorkommen. Desweiteren ist das alte Schlüsselwort `exp` für `experimental` nicht mehr gültig.
 
 * Die Jenkins-Jobs dürfen keine Abhängigkeiten zu weiteren Scripten, Dateien, etc. in site-ffka oder gluon haben.
   Stattdessen sollen benötigte Funktionen in die Jobs integriert werden.
