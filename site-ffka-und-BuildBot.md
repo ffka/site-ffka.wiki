@@ -28,13 +28,14 @@ Verteilen der Firmware:
   ist leider nicht haltbar, da in der gluon site.conf kein Pattern für `GLUON_BRANCH` existiert und
   dadurch die davon abhängige URL für das opkg-Repository nicht erstellt werden kann.  
   Somit liegen die Build-Artefakte benannt nach `GLUON_RELEASE` zukünftig parallel zueinander, beispielsweise so:  
-  `/images/0.2.99-beta20161130/{images,modules}/...`  
-  `/images/0.2.90-stable20161025/{images,modules}/...`  
-  `/images/0.2.107-experimental20161027/{images,modules}/...`  
-  `/images/rgr-0.2.97-beta20161029/{images,modules}/...`  
-  `/images/twi-0.2.99-beta20161028/{images,modules}/...`  
-  `/images/chris-0.2.97-kmod-usbnet/{images,modules}/...`  
-  `/images/stable` -> `/images/0.2.90-stable20161025`  
+  `/images/0.2.99-beta.1-20161130/{factory,sysupgrade,modules}/...`  
+  `/images/0.2.90-stable.2-20161025/{factory,sysupgrade,modules}/...`  
+  `/images/0.2.90-stable.1-20161024/{factory,sysupgrade,modules}/...`  
+  `/images/0.2.107-experimental.1-20161027/{factory,sysupgrade,modules}/...`  
+  `/images/rgr-0.2.97-beta.1-20161029/{factory,sysupgrade,modules}/...`  
+  `/images/twi-0.2.99-beta.1-20161028/{factory,sysupgrade,modules}/...`  
+  `/images/chris-0.2.97-kmod-usbnet.1-20160914/{factory,sysupgrade,modules}/...`  
+  `/images/stable` -> `/images/0.2.90-stable.2-20161025`  
 * Die Autoupdater-Pfade verweisen weiterhin auf  
   `/images/experimental`,  
   `/images/beta` bzw.  
