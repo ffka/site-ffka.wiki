@@ -18,7 +18,7 @@ Jenkins-VM:
 * Jenkins als CI für Pull Requests (Todo)  
   Idee: Jenkins startet einen Build, sobald ein Pull-Request gestellt wird.
 * Als BuildBot:  
-  Jenkins ueberwacht site-ffka und baut die Firmware auf Basis neuer Tags.  
+  Jenkins überwacht site-ffka und baut die Firmware auf Basis neuer Tags.  
   Die Build-Artefakte (FF-Firmware + kernel-module) werden auf dem Firmware-Webserver abgelegt,
   sodass der openwrt-Paketmanager opkg diese nutzen kann.  
   Eine Anpassung der Pfade des Autoupdaters findet NICHT automatisiert statt.
@@ -64,16 +64,18 @@ Voraussetzungen:
   Der fortlaufende Zähler zeigt den Entwicklungsfortschritt, der durch den Buildbot hinzugefügte Datumsstempel das Alter der Firmware an. Die URL zum Webserver sieht dann wie folgt aus:  
   `http://firmware.karlsruhe.freifunk.net/images/<GLUON_RELEASE>/{images,modules}/...`
 
+  Ebenso wird GLUON_BRANCH automatisch anhand des Tagnamen ermittelt. Daher dürfen die Schlüsselwörter `experimental`. `beta`, `stable` nur einzeln vorkommen. Desweiteren ist das alte Schlüsselwort `exp` für `experimental` nicht mehr gültig.
+
 * Die Jenkins-Jobs dürfen keine Abhängigkeiten zu weiteren Scripten, Dateien, etc. in site-ffka oder gluon haben.
   Stattdessen sollen benötigte Funktionen in die Jobs integriert werden.
 
 ***
 
 Transitionstabelle der Branches zu Tags:
-* experimental   -> 0.2.43-exp.1
+* experimental   -> 0.2.43-experimental.1
 * beta           -> 0.2.50-beta.1
-* gluon-master   -> 0.2.3-exp.1
-* gluon-2016.1   -> 0.2.70-exp.1
+* gluon-master   -> 0.2.3-experimental.1
+* gluon-2016.1   -> 0.2.70-experimental.1
 * gluon-2016.1.4 -> 0.2.75-stable.1
 * gluon-2016.1.6 -> 0.2.81-beta.1
 * gluon-2016.2   -> 0.2.91-beta.1
